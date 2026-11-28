@@ -1,7 +1,7 @@
 package Graphs;
 import java.util.*;
 class makingLargeIsland {
-    public int largestIsland(int[][] grid) {
+    public int makeLargestIsland(int[][] grid) {
 
         int n=grid.length;
         DisjointSet ds=new DisjointSet(n*n);
