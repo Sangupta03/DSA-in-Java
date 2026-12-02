@@ -1,4 +1,4 @@
-package BST;
+package Graphs;
 
 import java.util.*;
 class smallestStringSwap {
